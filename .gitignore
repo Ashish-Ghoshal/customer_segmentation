@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.env
+*.venv
+
+# Jupyter / IPython
+.ipynb_checkpoints
+.ipython/
+.jupyter/
+
+# Google Colab specific files (if any residual)
+# These might be created if you run parts of the local code in Colab again
+*.gcloudignore
+.gsutil
+.config/
+
+# Data
+data/online_retail_II.xlsx
+data/*.csv  
+
+
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db

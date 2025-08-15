@@ -1,0 +1,59 @@
+{
+    "kmeans": {
+        "optimal_k": 4,
+        "silhouette_score": 0.47426757926988067,
+        "davies_bouldin_index": 0.7950510466927312,
+        "calinski_harabasz_index": 6411.504653085547
+    },
+    "dbscan": [
+        {
+            "eps": 0.5,
+            "min_samples": 5,
+            "n_clusters": 2,
+            "n_noise_points": 25,
+            "silhouette_score": 0.21743666800623285,
+            "davies_bouldin_index": 1.3699998640659128,
+            "calinski_harabasz_index": 24.201902133715024
+        },
+        {
+            "eps": 0.7,
+            "min_samples": 7,
+            "n_clusters": 1,
+            "n_noise_points": 9,
+            "error": "Insufficient clusters or only noise for evaluation."
+        },
+        {
+            "eps": 1.0,
+            "min_samples": 10,
+            "n_clusters": 1,
+            "n_noise_points": 4,
+            "error": "Insufficient clusters or only noise for evaluation."
+        }
+    ],
+    "gmm": [
+        {
+            "n_components": 2,
+            "silhouette_score": 0.3720653531370632,
+            "davies_bouldin_index": 1.0505671141017539,
+            "calinski_harabasz_index": 3312.8660463783167
+        },
+        {
+            "n_components": 3,
+            "silhouette_score": 0.23481931310304968,
+            "davies_bouldin_index": 1.062236972563481,
+            "calinski_harabasz_index": 2272.642909719834
+        },
+        {
+            "n_components": 4,
+            "silhouette_score": 0.14778887195737989,
+            "davies_bouldin_index": 1.5306756872390226,
+            "calinski_harabasz_index": 1881.7990835225191
+        },
+        {
+            "n_components": 5,
+            "silhouette_score": 0.12953884114385786,
+            "davies_bouldin_index": 1.8062958464730117,
+            "calinski_harabasz_index": 2175.0295856023417
+        }
+    ]
+}

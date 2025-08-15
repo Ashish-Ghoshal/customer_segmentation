@@ -1,0 +1,22 @@
+{
+    "0": {
+        "Recency": 39.83,
+        "Frequency": 5.0,
+        "Monetary": 1951.47
+    },
+    "1": {
+        "Recency": 248.3,
+        "Frequency": 1.45,
+        "Monetary": 410.92
+    },
+    "2": {
+        "Recency": 52.77,
+        "Frequency": 1.98,
+        "Monetary": 539.68
+    },
+    "3": {
+        "Recency": 20.32,
+        "Frequency": 9.86,
+        "Monetary": 3373.27
+    }
+}
